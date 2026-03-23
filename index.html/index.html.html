@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DuoHustle.in</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#ffffff;
+  color:#111;
+}
+
+/* HERO */
+header{
+  text-align:center;
+  padding:100px 20px;
+}
+
+header h1{
+  font-size:3rem;
+  font-weight:700;
+}
+
+header h2{
+  margin-top:10px;
+  font-weight:500;
+}
+
+header p{
+  margin-top:10px;
+  color:#555;
+  font-size:14px;
+}
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 28px;
+  background:#111;
+  color:#fff;
+  border-radius:30px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#333;
+  transform:scale(1.05);
+}
+
+/* SECTION */
+section{
+  padding:70px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+h2{
+  margin-bottom:25px;
+  font-size:24px;
+}
+
+h3{
+  margin:30px 0 15px;
+}
+
+/* GRID */
+.services, .portfolio{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+/* CARD */
+.card{
+  border:1px solid #eee;
+  padding:18px;
+  border-radius:12px;
+  background:#fafafa;
+  text-align:center;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 15px 30px rgba(0,0,0,0.06);
+}
+
+.card img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:12px;
+}
+
+.card p{
+  font-size:14px;
+  margin-bottom:10px;
+}
+
+/* TESTIMONIAL */
+.testimonial{
+  background:#fafafa;
+  padding:15px;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:25px;
+  font-size:12px;
+  color:#777;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:#fff;
+  padding:15px;
+  border-radius:50%;
+  text-decoration:none;
+}
+
+/* MODAL */
+.modal{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.9);
+  justify-content:center;
+  align-items:center;
+}
+
+.modal img{
+  max-width:90%;
+  max-height:90%;
+}
+
+.modal.active{
+  display:flex;
+}
+
+/* ANIMATION */
+.fade{
+  opacity:0;
+  transform:translateY(20px);
+  transition:1s;
+}
+
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .services, .portfolio{
+    grid-template-columns:1fr;
+  }
+
+  header h1{
+    font-size:2.2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header class="fade">
+<h1>DuoHustle.in</h1>
+<h2>Build. Grow. Scale Your Business Online 🚀</h2>
+<p>We create ads, landing pages & websites that convert.</p>
+
+<a href="https://wa.me/919074221883?text=Hi%20DuoHustle,%20I%20want%20to%20start%20a%20project" class="btn">
+Start Your Project
+</a>
+</header>
+
+<!-- ABOUT -->
+<section class="fade">
+<h2>About Us</h2>
+<p>
+DuoHustle.in is a couple-run digital startup helping businesses grow online with high-converting ads, landing pages, and websites. We focus on simple, modern, and result-driven solutions.
+</p>
+</section>
+
+<!-- SERVICES -->
+<section class="fade">
+<h2>Our Services</h2>
+<div class="services">
+<div class="card">Meta Ads (Facebook & Instagram)</div>
+<div class="card">Landing Page Design</div>
+<div class="card">Logo & Poster Design</div>
+<div class="card">Website Development</div>
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="fade">
+<h2>Our Work</h2>
+
+<h3>Landing Pages</h3>
+<div class="portfolio">
+<div class="card">
+<img src="images/landing1.png" onclick="openModal(this)">
+<p>High Converting Landing Page</p>
+<a href="https://tezza-vip-landing.vercel.app/" target="_blank" class="btn">View Project</a>
+</div>
+
+<div class="card">
+<img src="images/landing2.png" onclick="openModal(this)">
+<p>Business Funnel Page</p>
+<a href="https://duo-hustle-in.vercel.app/" target="_blank" class="btn">View Project</a>
+</div>
+</div>
+
+<h3>Meta Ads</h3>
+<div class="portfolio">
+<div class="card">
+<img src="images/ad1.png" onclick="openModal(this)">
+<p>Ad Creative that boosts CTR</p>
+</div>
+
+<div class="card">
+<img src="images/ad2.png" onclick="openModal(this)">
+<p>High Performing Campaign Design</p>
+</div>
+</div>
+
+<h3>Logo & Poster</h3>
+<div class="portfolio">
+<div class="card">
+<img src="images/logo1.png" onclick="openModal(this)">
+<p>Modern Brand Logo</p>
+</div>
+
+<div class="card">
+<img src="images/poster1.png" onclick="openModal(this)">
+<p>High Impact Poster Design</p>
+</div>
+</div>
+
+<h3>Web Development</h3>
+<div class="portfolio">
+<div class="card">
+<img src="images/web1.png" onclick="openModal(this)">
+<p>Business Website UI</p>
+</div>
+
+<div class="card">
+<img src="images/web2.png" onclick="openModal(this)">
+<p>Responsive Landing Website</p>
+</div>
+</div>
+
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="fade">
+<h2>Testimonials</h2>
+<div class="testimonial">"Very clean and professional work!"</div>
+<div class="testimonial">"Fast delivery and great results."</div>
+</section>
+
+<!-- CTA -->
+<section class="fade" style="text-align:center;">
+<h2>Ready to Grow Your Business?</h2>
+<a href="https://wa.me/919074221883?text=Hi%20DuoHustle,%20I%20am%20interested%20in%20your%20services" class="btn">
+Contact on WhatsApp
+</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 DuoHustle.in
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/919074221883" class="whatsapp">💬</a>
+
+<!-- MODAL -->
+<div class="modal" id="modal" onclick="closeModal()">
+<img id="modalImg">
+</div>
+
+<!-- SCRIPT -->
+<script>
+function openModal(img){
+  document.getElementById("modal").classList.add("active");
+  document.getElementById("modalImg").src = img.src;
+}
+
+function closeModal(){
+  document.getElementById("modal").classList.remove("active");
+}
+
+const elements = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+  elements.forEach(el => {
+    const pos = el.getBoundingClientRect().top;
+    if(pos < window.innerHeight - 100){
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
